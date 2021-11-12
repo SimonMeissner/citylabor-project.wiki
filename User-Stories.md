@@ -1,18 +1,14 @@
 # User Stories
 
-## As a user who wants to share something, i want to 
+As a user i want to 
 
-* post an offer with a detailed description
-* locate the offer on a map
-* chat with other people and negotiate
-* look up what other people are sharing
- 
+* locate my garden on a map to receive an evaluation based on soil type etc. 
 
-## As a user who searches for offers, i want to 
+* choose input parameters that apply to my garden from a list of options as factors for the evaluation
 
-* look up what other people are sharing
-* filter through offers 
-* search for specific items
-* see where the offers are located on a map 
-* chat with the person who offers the stuff
+* receive an output from the machine learning model that tells me which plants are likely suitable for my garden
+
+* be able to use the application intuitively and without prior knowledge about plants or urban gardening
+
+* retrieve some additional information about how to plant and grow the suggested plants
   
