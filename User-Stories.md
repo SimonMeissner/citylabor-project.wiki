@@ -1,14 +1,14 @@
 # User Stories
 
-As a user i want to 
+As a user, I want to...
 
-* locate my garden on a map to receive an evaluation based on soil type etc. 
-
-* choose input parameters that apply to my garden from a list of options as factors for the evaluation
-
-* receive an output from the machine learning model that tells me which plants are likely suitable for my garden
-
-* be able to use the application intuitively and without prior knowledge about plants or urban gardening
-
-* retrieve some additional information about how to plant and grow the suggested plants
+* ...know which plants are suitable for my garden;
+* ...know when to plant them;
+* ...know when to harvest them;
+* ...know which plants I can plant at a given point in time;
+* ...know which plant to plant if I want to harvest at a given point in time;
+* ...know when to water the suggested plants and how much;
+* ...get this information as output in the form of a list from the web app;
+* ...retrieve some additional information about how to plant and grow the suggested plants;
+* ...be able to use the application intuitively.
   
