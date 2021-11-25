@@ -2,7 +2,7 @@
 
 As a user, I want to...
 
-* ...know which plants are suitable for my garden;
+* ...know which plants are suitable for my garden, based on my location and time of year;
 * ...know when to plant them;
 * ...know when to harvest them;
 * ...know which plants I can plant at a given point in time;
