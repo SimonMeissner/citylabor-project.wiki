@@ -11,7 +11,7 @@ As an urban gardener, I want to...
 * ...get this information as output in the form of a list from the web app, so I can have an overview;
 * ...retrieve some additional information about how to plant and grow the suggested plants, so I learn about the plants;
 * ...be able to use the application intuitively, so I can save time;
-* ...be able to use the app on different devices, so I can access the app from anywhere;
+* ...be able to use the app on different devices, so I can access the app from anywhere.
 
 As a plant enthusiast or analyst, I want to...
 
